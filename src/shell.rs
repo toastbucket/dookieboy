@@ -120,6 +120,8 @@ impl Shell {
                             if addr < INVAL {
                                 let val = gb.mem_read_byte(addr as u16);
                                 println!("[{:#06x}] = {:#04x}", addr, val);
+                            } else {
+                                println!("invalid address: {:#08x}", addr);
                             }
                         }
                     },
